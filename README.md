@@ -97,6 +97,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Auth0](https://auth0.com/) – Identity-as-a-service for authentication and authorization.
 - [Passbolt](https://www.passbolt.com/) – Self-hosted open-source password manager for teams.
 - [Have I Been Pwned](https://haveibeenpwned.com/) – Check if your credentials have been exposed.
+- [IMBA Wallet Agent API](https://api-docs.imbawallet.com/agent) - Ed25519 cryptographically signed prepaid spend-only API and MIT MCP servers (`https://github.com/IMBAwallet/agent-mcp`) enforcing bounded virtual card/eSIM budgets with zero crypto-withdrawal endpoints.
 
 ## Cloud Security
 
