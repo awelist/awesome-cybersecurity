@@ -47,6 +47,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Abuse.ch](https://abuse.ch/) – Malware and threat intelligence trackers.
 - [MISP](https://www.misp-project.org/) – Open-source threat intelligence sharing platform.
 - [VirusTotal](https://www.virustotal.com/) – Analyze files and URLs for malware, share results with the community.
+- [Yousecop-CyberMap-3D](https://github.com/Y0C3F/Yousecop-CyberMap-3D) – Real-time 3D interactive cyber threat map with animated attack arcs, multi-theme telemetry & SOC dashboard.
 
 ## Vulnerability Assessment & Penetration Testing
 
