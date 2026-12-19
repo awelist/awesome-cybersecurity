@@ -75,6 +75,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [OWASP Top Ten](https://owasp.org/www-project-top-ten/) – Key risks in web application security.
 - [Web Security Academy](https://portswigger.net/web-security) – Free learning resources on web vulnerabilities.
 - [Security Headers](https://securityheaders.com/) – Analyze HTTP response headers for best practices.
+- [es-chromium web scan](https://eyalsec.com/tools/es-chromium) – Scan a page you may test for DOM XSS, online and without an account.
 - [SQLMap](https://sqlmap.org/) – Automatic SQL injection and database takeover tool.
 
 ## Security Tools
