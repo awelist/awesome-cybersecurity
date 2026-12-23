@@ -83,6 +83,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [TheHarvester](https://github.com/laramies/theHarvester) – OSINT gathering tool for domains, emails, IPs.
 - [Amass](https://github.com/owasp-amass/amass) – In-depth DNS enumeration and network mapping.
 - [Autopsy](https://www.sleuthkit.org/autopsy/) – GUI for digital forensics and incident response.
+- [Beacon Firewall](https://beaconfirewall.com) – Offline prompt-injection firewall for AI agents that checks tool outputs, emails, documents and MCP tool descriptions before the agent acts.
 
 ## Incident Response & Forensics
 
