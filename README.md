@@ -83,6 +83,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [TheHarvester](https://github.com/laramies/theHarvester) – OSINT gathering tool for domains, emails, IPs.
 - [Amass](https://github.com/owasp-amass/amass) – In-depth DNS enumeration and network mapping.
 - [Autopsy](https://www.sleuthkit.org/autopsy/) – GUI for digital forensics and incident response.
+  - [NyxSynth PQC x402 Bench](https://github.com/NyxSynth/nyxsynth-pqc-x402-bench) - Zero-dependency Go 1.27 NIST FIPS 203 (ML-KEM-768) and FIPS 204 (ML-DSA-65) verification and HTTP 402 agent mandate benchmark harness.
 
 ## Incident Response & Forensics
 
