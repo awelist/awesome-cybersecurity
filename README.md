@@ -83,6 +83,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [TheHarvester](https://github.com/laramies/theHarvester) – OSINT gathering tool for domains, emails, IPs.
 - [Amass](https://github.com/owasp-amass/amass) – In-depth DNS enumeration and network mapping.
 - [Autopsy](https://www.sleuthkit.org/autopsy/) – GUI for digital forensics and incident response.
+- [Hadj Studio Automation Kit & Sentinel Quant OS](https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit) – Self-hosted, air-gapped FastAPI and n8n security audit MCP tooling and AI compliance operating system for US, UK, Canada, and EU financial and legal teams ($2,500/mo fixed institutional license, no discounts; MIT open-source kit available).
 
 ## Incident Response & Forensics
 
