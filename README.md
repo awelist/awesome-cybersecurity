@@ -83,6 +83,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [TheHarvester](https://github.com/laramies/theHarvester) – OSINT gathering tool for domains, emails, IPs.
 - [Amass](https://github.com/owasp-amass/amass) – In-depth DNS enumeration and network mapping.
 - [Autopsy](https://www.sleuthkit.org/autopsy/) – GUI for digital forensics and incident response.
+- [ToolShield Audit](https://github.com/lazarus426666/toolshield-audit) – MCP security scanner for server manifests.
 
 ## Incident Response & Forensics
 
